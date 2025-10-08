@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg.png?updatedAt=1759956124395",
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta",
+    "id": 1,
+    "description": "Fast, simple and secure messaging and calling for free around the world.",
+    "size": 35,
+    "reviews": 32000000,
+    "ratingAvg": 4.3,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1600000 },
+      { "name": "2 star", "count": 2400000 },
+      { "name": "3 star", "count": 6400000 },
+      { "name": "4 star", "count": 11200000 },
+      { "name": "5 star", "count": 20800000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(1).png?updatedAt=1759956194884",
+    "title": "Facebook",
+    "companyName": "Meta",
+    "id": 2,
+    "description": "Connect with friends, family and people who share the same interests as you.",
+    "size": 60,
+    "reviews": 28000000,
+    "ratingAvg": 4.1,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1800000 },
+      { "name": "2 star", "count": 2600000 },
+      { "name": "3 star", "count": 7200000 },
+      { "name": "4 star", "count": 10000000 },
+      { "name": "5 star", "count": 11200000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(2).png?updatedAt=1759956252626",
+    "title": "Instagram",
+    "companyName": "Meta",
+    "id": 3,
+    "description": "Share photos and videos, follow creators, and discover trends and stories.",
+    "size": 45,
+    "reviews": 24000000,
+    "ratingAvg": 4.2,
+    "downloads": 2000000000,
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 1400000 },
+      { "name": "3 star", "count": 3800000 },
+      { "name": "4 star", "count": 7200000 },
+      { "name": "5 star", "count": 11200000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(4).png?updatedAt=1759956349198",
+    "title": "YouTube",
+    "companyName": "Google",
+    "id": 4,
+    "description": "Enjoy videos, playlists and channels from creators around the world.",
+    "size": 120,
+    "reviews": 56000000,
+    "ratingAvg": 4.4,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 2400000 },
+      { "name": "2 star", "count": 3200000 },
+      { "name": "3 star", "count": 9600000 },
+      { "name": "4 star", "count": 15600000 },
+      { "name": "5 star", "count": 25600000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(5).png?updatedAt=1759956413800",
+    "title": "TikTok",
+    "companyName": "ByteDance",
+    "id": 5,
+    "description": "Short videos for entertainment, trends, and discovery across the globe.",
+    "size": 78,
+    "reviews": 48000000,
+    "ratingAvg": 4.5,
+    "downloads": 3000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 1800000 },
+      { "name": "3 star", "count": 5400000 },
+      { "name": "4 star", "count": 13200000 },
+      { "name": "5 star", "count": 28160000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(6).png?updatedAt=1759956466512",
+    "title": "Gmail",
+    "companyName": "Google",
+    "id": 6,
+    "description": "Secure, fast and organized email from Google — integrated with your Google account.",
+    "size": 35,
+    "reviews": 18000000,
+    "ratingAvg": 4.3,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 2200000 },
+      { "name": "4 star", "count": 5800000 },
+      { "name": "5 star", "count": 10400000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(8).png",
+    "title": "Spotify",
+    "companyName": "Spotify",
+    "id": 7,
+    "description": "Music and podcasts you love — discover, follow and listen across devices.",
+    "size": 70,
+    "reviews": 21000000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 4200000 },
+      { "name": "5 star", "count": 16100000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(9).png",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 8,
+    "description": "Share short-lived snaps, chat and discover AR experiences and stories.",
+    "size": 85,
+    "reviews": 9200000,
+    "ratingAvg": 4.1,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 5600000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(10).png",
+    "title": "X (Twitter)",
+    "companyName": "X Corp",
+    "id": 9,
+    "description": "See what's happening in real time — follow people, topics, and trends.",
+    "size": 60,
+    "reviews": 14000000,
+    "ratingAvg": 3.9,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 1800000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "4 star", "count": 3200000 },
+      { "name": "5 star", "count": 3800000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(11).png",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 10,
+    "description": "Watch TV shows and movies, stream originals and download for offline viewing.",
+    "size": 120,
+    "reviews": 16000000,
+    "ratingAvg": 4.2,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 1200000 },
+      { "name": "4 star", "count": 4200000 },
+      { "name": "5 star", "count": 10300000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(12).png",
+    "title": "Uber",
+    "companyName": "Uber Technologies",
+    "id": 11,
+    "description": "Request a ride, track your driver and pay — convenient transportation on demand.",
+    "size": 75,
+    "reviews": 6000000,
+    "ratingAvg": 4.0,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 1600000 },
+      { "name": "5 star", "count": 2800000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(13).png",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon",
+    "id": 12,
+    "description": "Shop millions of products, get deals and manage orders from your account.",
+    "size": 110,
+    "reviews": 12500000,
+    "ratingAvg": 4.4,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1400000 },
+      { "name": "4 star", "count": 3800000 },
+      { "name": "5 star", "count": 6520000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(14).png",
+    "title": "Google Maps",
+    "companyName": "Google",
+    "id": 13,
+    "description": "Navigate, explore local places, and get real-time traffic updates and directions.",
+    "size": 90,
+    "reviews": 18000000,
+    "ratingAvg": 4.5,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1600000 },
+      { "name": "4 star", "count": 4200000 },
+      { "name": "5 star", "count": 10900000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(15).png",
+    "title": "Zoom Cloud Meetings",
+    "companyName": "Zoom Video Communications",
+    "id": 14,
+    "description": "Video conferencing, online meetings and chat for work and personal use.",
+    "size": 85,
+    "reviews": 7400000,
+    "ratingAvg": 4.2,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 120000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 2400000 },
+      { "name": "5 star", "count": 3840000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(16).png",
+    "title": "Microsoft Teams",
+    "companyName": "Microsoft",
+    "id": 15,
+    "description": "Chat, meet, call, and collaborate in one place for work and school.",
+    "size": 120,
+    "reviews": 3100000,
+    "ratingAvg": 4.1,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 80000 },
+      { "name": "2 star", "count": 140000 },
+      { "name": "3 star", "count": 520000 },
+      { "name": "4 star", "count": 980000 },
+      { "name": "5 star", "count": 1600000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(17).png",
+    "title": "LinkedIn",
+    "companyName": "Microsoft",
+    "id": 16,
+    "description": "Professional networking to find jobs, post updates and build industry connections.",
+    "size": 85,
+    "reviews": 4200000,
+    "ratingAvg": 4.2,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 90000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 400000 },
+      { "name": "4 star", "count": 1200000 },
+      { "name": "5 star", "count": 2800000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(18).png",
+    "title": "Pinterest",
+    "companyName": "Pinterest, Inc.",
+    "id": 17,
+    "description": "Discover ideas and save creative inspiration across cooking, design, fashion and more.",
+    "size": 70,
+    "reviews": 2100000,
+    "ratingAvg": 4.3,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 50000 },
+      { "name": "3 star", "count": 220000 },
+      { "name": "4 star", "count": 720000 },
+      { "name": "5 star", "count": 1080000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(19).png",
+    "title": "Reddit",
+    "companyName": "Reddit",
+    "id": 18,
+    "description": "Join communities, share content and discuss topics you care about.",
+    "size": 65,
+    "reviews": 4300000,
+    "ratingAvg": 4.0,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1400000 },
+      { "name": "5 star", "count": 2550000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(20).png",
+    "title": "Dropbox",
+    "companyName": "Dropbox, Inc.",
+    "id": 19,
+    "description": "Store and share files securely with cloud syncing and collaboration tools.",
+    "size": 95,
+    "reviews": 920000,
+    "ratingAvg": 4.4,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 90000 },
+      { "name": "4 star", "count": 220000 },
+      { "name": "5 star", "count": 620000 }
+    ]
+  },
+  {
+    "image": "https://ik.imagekit.io/azfnpskmy/pngegg%20(21).png",
+    "title": "PayPal",
+    "companyName": "PayPal Holdings",
+    "id": 20,
+    "description": "Send and receive money safely, manage payments and check your balance.",
+    "size": 60,
+    "reviews": 1800000,
+    "ratingAvg": 4.2,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 50000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 450000 },
+      { "name": "5 star", "count": 1200000 }
+    ]
+  }
+]
