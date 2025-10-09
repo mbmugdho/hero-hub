@@ -21,7 +21,7 @@ const Allapps = () => {
     <div>
       <Container>
         <div>
-          <div className="text-center py-15">
+          <div className="text-center py-10">
             <h1 className="text-3xl md:text-4xl font-extrabold bg-gradient-to-tl from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
               Our All Applications
             </h1>
@@ -107,7 +107,7 @@ const Allapps = () => {
                       className="w-4 h-4"
                     />
                     <span className="text-orange-500 font-semibold text-sm">
-                      {app.ratingAvg?.toFixed(1) ?? 'N/A'}
+                      {app.ratingAvg?.toFixed(1) ?? '0'}
                     </span>
                   </div>
                 </div>
@@ -115,8 +115,6 @@ const Allapps = () => {
               </Link>
             ))}
           </div>
-
-        
         </div>
       </Container>
     </div>

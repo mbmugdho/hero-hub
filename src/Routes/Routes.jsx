@@ -3,7 +3,7 @@ import { createBrowserRouter } from 'react-router-dom';
 import Root from '../Pages/Root/Root';
 import ErrorPage from '../Pages/ErrorPage/ErrorPage'
 import Home from '../Pages/Home/Home'
-import Allapps from '../Pages/Allapps/Allapps';
+import Allapps from '../Pages/AllApps/Allapps';
 import MyInstallation from '../Pages/MyInstallation/MyInstallation';
 import AppDetails from '../Pages/AppDetails/AppDetails';
 

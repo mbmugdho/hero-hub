@@ -8,11 +8,11 @@ const Banner = () => {
   return (
     <div>
       <Container>
-        <div className="flex flex-col text-center items-center gap-6 mt-20">
+        <div className="flex flex-col text-center items-center gap-6 mt-10">
           <div>
             <p className="font-bold text-5xl">We Build</p>
             <p className="font-bold text-5xl">
-              {' '}
+              
               <span className="font-black text-6xl bg-gradient-to-tl from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">
                 Productive
               </span>{' '}
@@ -35,7 +35,7 @@ const Banner = () => {
               rel="noreferrer"
               className="flex items-center gap-2 btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl rounded-2xl hover:scale-105 transition"
             >
-              <img className="w-10 h-10" src={googlePlay} alt="Google Play" />{' '}
+              <img className="w-8 h-8" src={googlePlay} alt="Google Play" />{' '}
               Google Play
             </a>
 
@@ -45,12 +45,12 @@ const Banner = () => {
               rel="noreferrer"
               className="flex items-center gap-2 btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl rounded-2xl hover:scale-105 transition"
             >
-              <img className="w-10 h-10" src={appleStore} alt="Apple Store" />{' '}
+              <img className="w-8 h-8" src={appleStore} alt="Apple Store" />{' '}
               Apple Store
             </a>
           </div>
 
-          <div className=" mt-10">
+          <div className=" mt-5">
             <img src={bannerImg} alt="" />
           </div>
         </div>

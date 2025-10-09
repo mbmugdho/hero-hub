@@ -1,16 +1,19 @@
-# React + Vite
+# HERO HUB
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+HERO HUB is a modern web platform showcasing productivity apps developed to simplify, enhance, and streamline everyday digital experiences. Users can explore apps, check their ratings and downloads, and install them directly to their system. The platform includes features like app search, installation tracking, and analytics for each app. 
 
-Currently, two official plugins are available:
+## Features
+- Browse all apps with detailed info (downloads, ratings, reviews)
+- Search functionality to quickly find apps
+- App installation tracking with local storage
+- Installation page showing all installed apps
+- Responsive design with mobile-friendly navigation
+- Charts to display app rating distribution
+- Smooth loading animations
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies
+- **Frontend:** React, Tailwind CSS, React Router, Recharts  
+- **State Management:** useState, useEffect  
+- **Notifications:** react-hot-toast  
+- **Deployment:** Any static hosting (Netlify, Vercel, etc.)

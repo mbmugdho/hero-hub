@@ -16,10 +16,10 @@ const Home = () => {
       <Banner></Banner>
 
       <Container>
-        <div className="flex flex-col items-center gap-6 my-10">
-        <div className="text-center my-20">
+        <div className="flex flex-col items-center gap-6 my-5">
+        <div className="text-center my-5">
           <h1 className="text-4xl font-bold">Trending Apps</h1>
-          <p>Explore All Trending Apps on the Market developed by us</p>
+          <p className="mt-2">Explore All Trending Apps on the Market developed by us</p>
         </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
@@ -76,7 +76,7 @@ const Home = () => {
 
         <div className="mt-10">
           <Link to="/apps">
-            <button className="flex items-center gap-2 bg-gradient-to-tl from-[#632EE3] to-[#9F62F2] text-white px-6 py-2 rounded-2xl shadow-md hover:scale-105 transition">
+            <button className="flex items-center gap-2 bg-gradient-to-tl from-[#632EE3] to-[#9F62F2] text-white px-6 py-2 rounded-2xl shadow-md hover:scale-105 transition cursor-pointer">
               Show All
             </button>
           </Link>
