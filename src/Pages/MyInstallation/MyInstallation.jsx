@@ -128,11 +128,7 @@ const MyInstallation = () => {
         </div>
       ) : (
         <div className="flex flex-col justify-center items-center mt-20 gap-4">
-          <img
-            src="/no-installations.png"
-            alt="No Installed Apps"
-            className="w-60 h-60 object-contain"
-          />
+         
           <p className="text-gray-500 text-lg">No Installed Apps Yet </p>
           <Link
             to="/apps"
