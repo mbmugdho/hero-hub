@@ -68,11 +68,7 @@ const Navbar = () => {
           </div>
 
           <div className="hidden md:block">
-            <a
-              href="https://github.com/programminghero1"
-              target="_blank"
-              rel="noref"
-            >
+            <a href="https://github.com/mbmugdho" target="_blank" rel="noref">
               <button className="flex items-center gap-2 btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl bg-gradient-to-tl from-[#632EE3] to-[#9F62F2] text-white rounded-2xl hover:scale-105 transition">
                 <FaGithub /> Contribute
               </button>
@@ -96,12 +92,12 @@ const Navbar = () => {
               <Link to="/apps" onClick={() => setIsOpen(false)}>
                 <p className="font-bold hover:text-[#632EE3]">Apps</p>
               </Link>
-              <Link to="/my-installation" onClick={() => setIsOpen(false)}>
+              <Link to="/installation" onClick={() => setIsOpen(false)}>
                 <p className="font-bold hover:text-[#632EE3]">Installation</p>
               </Link>
 
               <a
-                href="https://github.com/programminghero1"
+                href="https://github.com/mbmugdho"
                 target="_blank"
                 rel="noreferrer"
                 onClick={() => setIsOpen(false)}
