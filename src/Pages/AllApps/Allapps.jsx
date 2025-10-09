@@ -3,9 +3,20 @@ import { useLoaderData, Link } from 'react-router-dom'
 import downloadImg from '../../assets/icon-downloads.png'
 import ratingImg from '../../assets/icon-ratings.png'
 import Container from '../../Component/Container/Container'
+import { useState } from 'react'
+import AppNotFound from '../AppNotFound/AppNotFound'
 
 const Allapps = () => {
   const apps = useLoaderData()
+  const [search, setSearch] = useState('')
+
+  const filteredApps = apps.filter(app =>
+    app.title.toLowerCase().includes(search.toLowerCase())
+  )
+
+  if (filteredApps.length === 0) {
+    return <AppNotFound></AppNotFound>
+  }
   return (
     <div>
       <Container>
@@ -22,9 +33,9 @@ const Allapps = () => {
 
           <div className="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
             <p className="font-semibold text-gray-700">
-              <span className="text-[#632EE3]"> ({apps.length}) </span> Apps Found
+              <span className="text-[#632EE3]"> ({filteredApps.length}) </span> Apps Found
             </p>
-            <label className="input rounded-2xl">
+            <label className="input rounded-2xl flex items-center gap-2">
               <svg
                 className="h-[1em] opacity-50"
                 xmlns="http://www.w3.org/2000/svg"
@@ -41,12 +52,18 @@ const Allapps = () => {
                   <path d="m21 21-4.3-4.3"></path>
                 </g>
               </svg>
-              <input type="search" required placeholder="Search" />
+              <input
+                type="search"
+                placeholder="Search"
+                value={search}
+                onChange={e => setSearch(e.target.value)}
+                className="ml-2"
+              />
             </label>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
-            {apps.map((app) => (
+            {filteredApps.map((app) => (
               <Link
                 to={`/app/${app.id}`}
                 key={app.id}
@@ -77,7 +94,7 @@ const Allapps = () => {
                       className="w-4 h-4"
                     />
                     <span className="text-green-600 font-semibold text-sm">
-                      {app.downloads >= 100000000
+                      {app.downloads >= 1000000
                         ? `${(app.downloads / 100000000).toFixed(0)}M`
                         : app.downloads.toLocaleString()}
                     </span>

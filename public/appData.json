@@ -6,7 +6,7 @@
     "id": 1,
     "description": "Fast, simple and secure messaging and calling for free around the world.",
     "size": 35,
-    "reviews": 32000000,
+    "reviews": 3200,
     "ratingAvg": 4.3,
     "downloads": 5000000000,
     "ratings": [
@@ -24,7 +24,7 @@
     "id": 2,
     "description": "Connect with friends, family and people who share the same interests as you.",
     "size": 60,
-    "reviews": 28000000,
+    "reviews": 2800,
     "ratingAvg": 4.1,
     "downloads": 5000000000,
     "ratings": [
@@ -42,7 +42,7 @@
     "id": 3,
     "description": "Share photos and videos, follow creators, and discover trends and stories.",
     "size": 45,
-    "reviews": 24000000,
+    "reviews": 2400,
     "ratingAvg": 4.2,
     "downloads": 2000000000,
     "ratings": [
@@ -60,7 +60,7 @@
     "id": 4,
     "description": "Enjoy videos, playlists and channels from creators around the world.",
     "size": 120,
-    "reviews": 56000000,
+    "reviews": 5600,
     "ratingAvg": 4.4,
     "downloads": 5000000000,
     "ratings": [
@@ -78,7 +78,7 @@
     "id": 5,
     "description": "Short videos for entertainment, trends, and discovery across the globe.",
     "size": 78,
-    "reviews": 48000000,
+    "reviews": 4800,
     "ratingAvg": 4.5,
     "downloads": 3000000000,
     "ratings": [
@@ -96,7 +96,7 @@
     "id": 6,
     "description": "Secure, fast and organized email from Google — integrated with your Google account.",
     "size": 35,
-    "reviews": 18000000,
+    "reviews": 1800,
     "ratingAvg": 4.3,
     "downloads": 5000000000,
     "ratings": [
@@ -114,7 +114,7 @@
     "id": 7,
     "description": "Music and podcasts you love — discover, follow and listen across devices.",
     "size": 70,
-    "reviews": 21000000,
+    "reviews": 2100,
     "ratingAvg": 4.6,
     "downloads": 1000000000,
     "ratings": [
@@ -132,7 +132,7 @@
     "id": 8,
     "description": "Share short-lived snaps, chat and discover AR experiences and stories.",
     "size": 85,
-    "reviews": 9200000,
+    "reviews": 9200,
     "ratingAvg": 4.1,
     "downloads": 1000000000,
     "ratings": [
@@ -150,7 +150,7 @@
     "id": 9,
     "description": "See what's happening in real time — follow people, topics, and trends.",
     "size": 60,
-    "reviews": 14000000,
+    "reviews": 1400,
     "ratingAvg": 3.9,
     "downloads": 1000000000,
     "ratings": [
@@ -168,7 +168,7 @@
     "id": 10,
     "description": "Watch TV shows and movies, stream originals and download for offline viewing.",
     "size": 120,
-    "reviews": 16000000,
+    "reviews": 1600,
     "ratingAvg": 4.2,
     "downloads": 1000000000,
     "ratings": [
@@ -186,7 +186,7 @@
     "id": 11,
     "description": "Request a ride, track your driver and pay — convenient transportation on demand.",
     "size": 75,
-    "reviews": 6000000,
+    "reviews": 6000,
     "ratingAvg": 4.0,
     "downloads": 1000000000,
     "ratings": [
@@ -204,7 +204,7 @@
     "id": 12,
     "description": "Shop millions of products, get deals and manage orders from your account.",
     "size": 110,
-    "reviews": 12500000,
+    "reviews": 1250,
     "ratingAvg": 4.4,
     "downloads": 1000000000,
     "ratings": [
@@ -222,7 +222,7 @@
     "id": 13,
     "description": "Navigate, explore local places, and get real-time traffic updates and directions.",
     "size": 90,
-    "reviews": 18000000,
+    "reviews": 1800,
     "ratingAvg": 4.5,
     "downloads": 5000000000,
     "ratings": [
@@ -240,7 +240,7 @@
     "id": 14,
     "description": "Video conferencing, online meetings and chat for work and personal use.",
     "size": 85,
-    "reviews": 7400000,
+    "reviews": 7400,
     "ratingAvg": 4.2,
     "downloads": 500000000,
     "ratings": [
@@ -258,7 +258,7 @@
     "id": 15,
     "description": "Chat, meet, call, and collaborate in one place for work and school.",
     "size": 120,
-    "reviews": 3100000,
+    "reviews": 3100,
     "ratingAvg": 4.1,
     "downloads": 500000000,
     "ratings": [
@@ -276,7 +276,7 @@
     "id": 16,
     "description": "Professional networking to find jobs, post updates and build industry connections.",
     "size": 85,
-    "reviews": 4200000,
+    "reviews": 4200,
     "ratingAvg": 4.2,
     "downloads": 1000000000,
     "ratings": [
@@ -294,7 +294,7 @@
     "id": 17,
     "description": "Discover ideas and save creative inspiration across cooking, design, fashion and more.",
     "size": 70,
-    "reviews": 2100000,
+    "reviews": 2100,
     "ratingAvg": 4.3,
     "downloads": 500000000,
     "ratings": [
@@ -312,7 +312,7 @@
     "id": 18,
     "description": "Join communities, share content and discuss topics you care about.",
     "size": 65,
-    "reviews": 4300000,
+    "reviews": 4300,
     "ratingAvg": 4.0,
     "downloads": 500000000,
     "ratings": [
@@ -330,7 +330,7 @@
     "id": 19,
     "description": "Store and share files securely with cloud syncing and collaboration tools.",
     "size": 95,
-    "reviews": 920000,
+    "reviews": 920,
     "ratingAvg": 4.4,
     "downloads": 500000000,
     "ratings": [
@@ -348,7 +348,7 @@
     "id": 20,
     "description": "Send and receive money safely, manage payments and check your balance.",
     "size": 60,
-    "reviews": 1800000,
+    "reviews": 1800,
     "ratingAvg": 4.2,
     "downloads": 500000000,
     "ratings": [

@@ -4,7 +4,7 @@ import { FaGithub } from "react-icons/fa";
 import { FaTimes } from "react-icons/fa";
 import { FaBars } from "react-icons/fa";
 import Container from '../Container/Container';
-import { NavLink } from 'react-router'; 
+import { NavLink, Link } from 'react-router'; 
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
