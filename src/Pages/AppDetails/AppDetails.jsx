@@ -48,11 +48,11 @@ const AppDetails = () => {
     <Container>
       <div className="py-10 space-y-10">
         <div className="flex flex-col items-center md:flex-row gap-15">
-          <div className="w-full max-w-[250px]">
+          <div className="w-full max-w-xs sm:max-w-[250px]">
             <img
               src={app.image}
               alt={app.title}
-              className="bg-white p-10 m-10 shadow rounded-xl"
+              className="w-full h-auto p-4 sm:p-10 shadow rounded-xl object-contain"
             />
           </div>
           <div className="flex flex-col md:flex-row items-center md:items-start gap-6  p-6">
@@ -127,7 +127,7 @@ const AppDetails = () => {
           </ResponsiveContainer>
         </div>
 
-        <div>
+        <div className='p-2'>
           <h2 className="text-2xl font-bold mb-4">About {app.title}</h2>
           <div className="text-gray-700 leading-relaxed space-y-5">
             <p>
