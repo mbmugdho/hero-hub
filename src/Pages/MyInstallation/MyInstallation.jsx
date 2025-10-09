@@ -19,7 +19,7 @@ const MyInstallation = () => {
     const updated = installedApps.filter((app) => app.id !== id)
     setInstalledApps(updated)
     localStorage.setItem('installedApps', JSON.stringify(updated))
-    toast.success('App uninstalled successfully 🚀')
+    toast.success('App uninstalled successfully')
   }
 
   const handleSort = (type) => {
@@ -133,7 +133,7 @@ const MyInstallation = () => {
             alt="No Installed Apps"
             className="w-60 h-60 object-contain"
           />
-          <p className="text-gray-500 text-lg">No Installed Apps Yet 😢</p>
+          <p className="text-gray-500 text-lg">No Installed Apps Yet </p>
           <Link
             to="/apps"
             className="bg-gradient-to-tl from-[#632EE3] to-[#9F62F2] text-white px-6 py-2 rounded-2xl mt-2 hover:scale-105 transition"
