@@ -24,7 +24,7 @@ const Banner = () => {
                 HERO HUB
               </span>
               , we craft innovative apps designed to make everyday life simpler,
-              smarter, and more exciting. <br /> Our goal is to turn your ideas
+              smarter, and more exciting.  Our goal is to turn your ideas <br />
               into digital experiences that truly make an impact.
             </p>
           </div>
@@ -33,9 +33,9 @@ const Banner = () => {
               href="https://play.google.com/store/games?hl=en"
               target="_blank"
               rel="noreferrer"
-              className="flex items-center gap-2 btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl rounded-2xl hover:scale-105 transition"
+              className="flex items-center gap-2 btn btn-md lg:btn-lg xl:btn-xl rounded-2xl hover:scale-105 transition"
             >
-              <img className="w-8 h-8" src={googlePlay} alt="Google Play" />{' '}
+              <img className="w-9 h-9" src={googlePlay} alt="Google Play" />{' '}
               Google Play
             </a>
 
@@ -43,9 +43,9 @@ const Banner = () => {
               href="https://www.apple.com/app-store/"
               target="_blank"
               rel="noreferrer"
-              className="flex items-center gap-2 btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl rounded-2xl hover:scale-105 transition"
+              className="flex items-center gap-2 btn btn-md lg:btn-lg xl:btn-xl rounded-2xl hover:scale-105 transition"
             >
-              <img className="w-8 h-8" src={appleStore} alt="Apple Store" />{' '}
+              <img className="w-9 h-9" src={appleStore} alt="Apple Store" />{' '}
               Apple Store
             </a>
           </div>

@@ -5,20 +5,23 @@ import { toast } from 'react-hot-toast'
 import downloadImg from '../../assets/icon-downloads.png'
 import ratingImg from '../../assets/icon-ratings.png'
 import { Link } from 'react-router-dom'
+import {
+  getInstalledApps,
+  saveInstalledApps,
+} from '../../utilities/localstorage'
 
 const MyInstallation = () => {
   const [installedApps, setInstalledApps] = useState([])
   const [sortType, setSortType] = useState('')
 
   useEffect(() => {
-    const storedApps = JSON.parse(localStorage.getItem('installedApps')) || []
-    setInstalledApps(storedApps)
+    setInstalledApps(getInstalledApps())
   }, [])
 
   const handleUninstall = (id) => {
     const updated = installedApps.filter((app) => app.id !== id)
     setInstalledApps(updated)
-    localStorage.setItem('installedApps', JSON.stringify(updated))
+    saveInstalledApps(updated)
     toast.success('App uninstalled successfully')
   }
 
@@ -128,7 +131,6 @@ const MyInstallation = () => {
         </div>
       ) : (
         <div className="flex flex-col justify-center items-center mt-20 gap-4">
-         
           <p className="text-gray-500 text-lg">No Installed Apps Yet </p>
           <Link
             to="/apps"

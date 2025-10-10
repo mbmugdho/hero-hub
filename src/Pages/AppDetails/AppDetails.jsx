@@ -15,31 +15,34 @@ import ratingImg from '../../assets/icon-ratings.png'
 import reviewImg from '../../assets/icon-review.png'
 import AppNotFound from '../AppNotFound/AppNotFound'
 
+import {
+  getInstalledApps,
+  saveInstalledApps,
+  isInstalled,
+} from '../../utilities/localstorage'
+
 const AppDetails = () => {
   const apps = useLoaderData()
   const { id } = useParams()
   const app = apps.find((a) => a.id === parseInt(id))
-  const [installed, setInstalled] = useState(false)
+  const [installed, setInstalled] = useState(app ? isInstalled(app.id) : false)
   const navigate = useNavigate()
 
   if (!app) {
-    return <AppNotFound />
+    return <AppNotFound></AppNotFound>
   }
 
   const handleInstall = () => {
-    setInstalled(true)
-
-    const storedApps = JSON.parse(localStorage.getItem('installedApps')) || []
-
-    const alreadyInstalled = storedApps.some((a) => a.id === app.id)
-    if (alreadyInstalled) {
+    if (installed) {
       toast.error(`${app.title} is already installed!`)
       return
     }
 
+    const storedApps = getInstalledApps()
     storedApps.push(app)
-    localStorage.setItem('installedApps', JSON.stringify(storedApps))
+    saveInstalledApps(storedApps)
 
+    setInstalled(true)
     toast.success(`${app.title} installed successfully!`)
     setTimeout(() => navigate('/installation'), 1000)
   }
@@ -55,7 +58,8 @@ const AppDetails = () => {
               className="w-full h-auto p-4 sm:p-10 shadow rounded-xl object-contain"
             />
           </div>
-          <div className="flex flex-col md:flex-row items-center md:items-start gap-6  p-6">
+
+          <div className="flex flex-col md:flex-row items-center md:items-start gap-6 p-6">
             <div className="flex-1">
               <h1 className="text-3xl font-bold">{app.title}</h1>
               <p className="text-gray-600 font-medium">
@@ -64,17 +68,17 @@ const AppDetails = () => {
               <hr className="mt-4 mb-2 border-gray-300" />
 
               <div className="flex flex-wrap gap-15 text-sm">
-                <span className="flex flex-col items-center gap-2  px-3 ">
+                <span className="flex flex-col items-center gap-2 px-3">
                   <img src={downloadImg} alt="" />
                   <p className="font-bold">Downloads</p>
                   <p className="text-2xl font-bold">
-                    {' '}
-                    {app.downloads >= 1000000
-                      ? `${(app.downloads / 1000000000).toFixed(0)}M`
+                    {app.downloads >= 10000000
+                      ? `${(app.downloads / 100000000).toFixed(1)}M`
                       : app.downloads.toLocaleString()}
                   </p>
                 </span>
-                <span className="flex flex-col items-center gap-2  px-3  ">
+
+                <span className="flex flex-col items-center gap-2 px-3">
                   <img src={ratingImg} alt="" />
                   <p className="font-bold">Rating</p>
                   <p className="text-2xl font-bold">
@@ -82,10 +86,10 @@ const AppDetails = () => {
                   </p>
                 </span>
 
-                <span className="flex flex-col items-center gap-2  px-3  ">
+                <span className="flex flex-col items-center gap-2 px-3">
                   <img src={reviewImg} alt="" />
                   <p className="font-bold">Review</p>
-                  <p className="text-2xl font-bold"> {app.reviews}</p>
+                  <p className="text-2xl font-bold">{app.reviews}</p>
                 </span>
               </div>
 
@@ -104,7 +108,7 @@ const AppDetails = () => {
           </div>
         </div>
 
-        <hr className=" border-gray-300" />
+        <hr className="border-gray-300" />
 
         <div>
           <h2 className="text-2xl font-bold mb-4">Ratings</h2>
@@ -127,7 +131,7 @@ const AppDetails = () => {
           </ResponsiveContainer>
         </div>
 
-        <div className='p-2'>
+        <div className="p-2">
           <h2 className="text-2xl font-bold mb-4">About {app.title}</h2>
           <div className="text-gray-700 leading-relaxed space-y-5">
             <p>

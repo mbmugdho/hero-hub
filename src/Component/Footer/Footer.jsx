@@ -18,8 +18,8 @@ const Footer = () => {
           </aside>
 
           <nav className="flex flex-col items-start sm:items-end">
-            <h6 className="footer-title mb-2">Social</h6>
-            <div className="flex gap-4">
+            
+            <div className="flex gap-5">
               <a>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -60,7 +60,7 @@ const Footer = () => {
         <hr className="border-neutral-content" />
 
         <div className="p-4 text-center">
-          <p className="text-sm text-white">© 2023 HERO HUB. All rights reserved.</p>
+          <p className="text-sm text-white">© 2023 HERO HUB. All rights reserved By Mugdho</p>
         </div>
       </Container>
     </div>
